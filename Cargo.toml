@@ -1,0 +1,14 @@
+[package]
+name = "pyrsfnfile"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "pyrsfnfile"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = "0.27.0"
+rsfn-file = { git = "https://github.com/eduardoklosowski/rsfn-file.git", branch = "lib" }
