@@ -17,7 +17,6 @@ classifiers = [
     "Programming Language :: Python :: Implementation :: PyPy",
     "Topic :: Software Development",
     "Typing :: Typed",
-    "Private :: Do Not Upload",
 ]
 dynamic = ["version"]
 
