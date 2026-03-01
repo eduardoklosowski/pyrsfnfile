@@ -10,5 +10,5 @@ name = "pyrsfnfile"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = "0.27.0"
+pyo3 = "0.28.2"
 rsfn-file = { git = "https://github.com/eduardoklosowski/rsfn-file.git", branch = "lib" }
